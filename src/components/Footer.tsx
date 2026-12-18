@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { COMPANY } from '../config/company';
 import { asset } from '../lib/asset';
-import { locations } from '../data';
 
 const EXPLORE = [
   { to: '/', label: 'Home' },
@@ -14,7 +13,7 @@ const EXPLORE = [
 export default function Footer() {
   return (
     <footer className="bg-brand-navy-dark text-[#B9C6DA]">
-      <div className="mx-auto grid max-w-container grid-cols-1 gap-9 px-6 pb-10 pt-16 sm:grid-cols-2 sm:px-8 md:pt-20 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr] lg:gap-14 lg:pt-[88px]">
+      <div className="mx-auto grid max-w-container grid-cols-1 gap-9 px-6 pb-10 pt-16 sm:grid-cols-2 sm:px-8 md:pt-20 lg:grid-cols-[1.5fr_1fr_1fr] lg:gap-14 lg:pt-[88px]">
         <div>
           <div className="mb-5 flex items-center gap-3">
             <span className="flex h-[46px] w-[46px] items-center justify-center overflow-hidden rounded-full bg-white">
@@ -66,21 +65,6 @@ export default function Footer() {
               {COMPANY.email}
             </a>
             <span>{COMPANY.hours}</span>
-          </div>
-        </div>
-
-        <div>
-          <div className="mb-[18px] text-[13px] font-semibold uppercase tracking-[0.1em] text-white">
-            Offices
-          </div>
-          <div className="flex flex-col gap-4">
-            {locations.map((loc) => (
-              <div key={loc.label} className="text-[15px] leading-relaxed text-[#B9C6DA]">
-                {loc.line1}
-                <br />
-                {loc.line2}
-              </div>
-            ))}
           </div>
         </div>
       </div>

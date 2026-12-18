@@ -2,7 +2,6 @@ import type {
   Benefit,
   CompanyValue,
   JobRole,
-  OfficeLocation,
   ServiceCategory,
   ValueProp,
 } from './types';
@@ -162,15 +161,6 @@ export const companyValues: CompanyValue[] = [
     num: '04',
     title: 'Professional',
     desc: 'Skilled, credentialed caregivers held to the highest standards.',
-  },
-];
-
-export const locations: OfficeLocation[] = [
-  {
-    label: 'Magnolia Office',
-    city: 'Magnolia, TX',
-    line1: '506 Honea Egypt Rd, Suite 955',
-    line2: 'Magnolia, TX 77354',
   },
 ];
 

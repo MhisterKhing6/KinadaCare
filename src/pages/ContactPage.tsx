@@ -1,7 +1,6 @@
 import Eyebrow from '../components/ui/Eyebrow';
 import Button from '../components/ui/Button';
 import { COMPANY } from '../config/company';
-import { locations } from '../data';
 import Seo from '../components/Seo';
 
 /* Inline icons keep the page self-contained (no icon dependency). */
@@ -27,18 +26,6 @@ const ClockIcon = ({ className = '' }) => (
   <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
     <circle cx="12" cy="12" r="8.5" stroke="currentColor" strokeWidth="1.7" />
     <path d="M12 7.5V12l3 2" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
-  </svg>
-);
-
-const PinIcon = ({ className = '' }) => (
-  <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
-    <path
-      d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"
-      stroke="currentColor"
-      strokeWidth="1.7"
-      strokeLinejoin="round"
-    />
-    <circle cx="12" cy="10" r="2.5" stroke="currentColor" strokeWidth="1.7" />
   </svg>
 );
 
@@ -133,11 +120,11 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Details + office */}
+      {/* Details */}
       <section className="border-t border-line-warm">
-        <div className="mx-auto grid max-w-container grid-cols-1 items-start gap-6 px-6 py-12 sm:px-8 md:py-20 lg:grid-cols-2 lg:gap-8">
+        <div className="mx-auto max-w-container px-6 py-12 sm:px-8 md:py-20">
           {/* Quick details */}
-          <div className="rounded-[22px] bg-brand-navy p-8 text-white md:p-10">
+          <div className="rounded-[22px] bg-brand-navy p-8 text-white md:p-10 lg:max-w-[calc(50%-1rem)]">
             <div className="mb-6 flex items-center gap-3 text-[#9FB3D4]">
               <ClockIcon className="h-5 w-5" />
               <span className="text-xs font-semibold uppercase tracking-[0.14em]">
@@ -170,23 +157,6 @@ export default function ContactPage() {
                     {row.value}
                   </span>
                 )}
-              </div>
-            ))}
-          </div>
-
-          {/* Office locations */}
-          <div className="flex flex-col gap-6">
-            {locations.map((loc) => (
-              <div key={loc.label} className="rounded-[22px] border border-line bg-cream p-8 md:p-10">
-                <span className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-full bg-brand-green/10 text-brand-green">
-                  <PinIcon className="h-6 w-6" />
-                </span>
-                <div className="mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-brand-green">
-                  {loc.label}
-                </div>
-                <div className="mb-1 text-lg font-semibold leading-snug text-ink">{loc.city}</div>
-                <div className="text-[15px] leading-relaxed text-body-soft">{loc.line1}</div>
-                <div className="text-[15px] leading-relaxed text-body-soft">{loc.line2}</div>
               </div>
             ))}
           </div>

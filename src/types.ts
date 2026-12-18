@@ -27,13 +27,6 @@ export interface CompanyValue {
   desc: string;
 }
 
-export interface OfficeLocation {
-  label: string;
-  city: string;
-  line1: string;
-  line2: string;
-}
-
 export interface JobRole {
   title: string;
   type: string;
